@@ -153,6 +153,27 @@
     border-radius: 5px;
   }
 
+  .support {
+    text-align: center;
+    margin: 8px 0 56px;
+  }
+  .support p {
+    color: var(--text-dim);
+    font-size: 0.95rem;
+    margin: 0 0 16px;
+  }
+  .support-btn {
+    display: inline-block;
+    background: var(--accent);
+    color: #1a0f0a;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 10px;
+    padding: 12px 24px;
+    font-size: 0.95rem;
+  }
+  .support-btn:hover { background: var(--accent-soft); }
+
   footer {
     text-align: center;
     color: var(--text-dim);
@@ -217,6 +238,11 @@
       <h2>어떻게 동작하나요</h2>
       <p>카메라 프레임마다 얼굴 랜드마크에서 양쪽 눈 윤곽의 세로/가로 비율을 계산해 눈이 얼마나 열려 있는지 추적합니다.</p>
       <p>이 비율이 임계값 아래로 일정 시간(기본 1.5초) 이상 유지되면 졸음으로 판정하고, 눈을 다시 뜰 때까지 진동(또는 알림음)을 반복합니다.</p>
+    </div>
+
+    <div class="support">
+      <p>이 앱이 마음에 드셨다면, 커피 한 잔으로 응원해주세요 ☕</p>
+      <a class="support-btn" href="https://buymeacoffee.com/bemorebmc" target="_blank" rel="noopener">Buy me a coffee</a>
     </div>
 
     <footer>
